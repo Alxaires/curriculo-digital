@@ -555,3 +555,62 @@ a.chip:hover{border-color:var(--silver);background:var(--glass-2)}
 .elogo{filter:none;max-width:120px;max-height:64px;opacity:.95;margin-top:4px}
 .elogo.wide{max-width:170px;max-height:44px}
 .elogo{max-width:104px;max-height:92px}.elogo.wide{max-width:190px;max-height:52px}
+
+/* =====================================================================
+   REFINAMENTO VISUAL (polimento) — sem alterar conteúdo, estrutura ou links
+   ===================================================================== */
+/* Tipografia: quebras de linha equilibradas */
+h1,h2,h3,.ch-t,.fin-q,.ch-tag{text-wrap:balance}
+p,li,.ch-desc,.pr-sum{text-wrap:pretty}
+.sh h2,.h2{letter-spacing:-.035em}
+.mini{letter-spacing:.2em}
+
+/* Ritmo vertical: menos vazio sobrando entre blocos, sem compactar */
+.profile{padding-bottom:clamp(56px,7vw,104px)}
+.pr-diff{margin-top:clamp(28px,3.4vw,48px)}
+.ch-art{max-height:min(70vh,560px)}
+
+/* Nome no mobile: sobrenome inteiro, sem divisão artificial */
+@media (max-width:700px){
+  .name{font-size:calc((100vw - 2*var(--gut) - .02rem)/5.95);line-height:.9}
+  .name .ln{white-space:nowrap;width:max-content}
+  .hero-meta{margin-bottom:4px}
+  .hero-grid{row-gap:22px}
+  .profile{padding-bottom:56px}
+  .ch .ch-art,.ch1 .ch-art,.ch2 .ch-art,.ch3 .ch-art,.ch4 .ch-art{width:min(86%,300px);margin-top:28px;margin-bottom:-8px}
+  .ch{padding-top:56px;padding-bottom:56px}
+}
+@media (min-width:701px) and (max-width:1024px){.name{font-size:min(15.2vw,9rem)}}
+
+/* Cards: superfícies mais leves e consistentes */
+.spec-l li{border-color:rgba(152,187,216,.18);background:linear-gradient(135deg,rgba(76,141,255,.09),rgba(22,46,77,.28));box-shadow:0 10px 30px -22px rgba(0,0,0,.7)}
+.diff{border-color:rgba(152,187,216,.2);background:radial-gradient(120% 140% at 0% 0%,rgba(76,141,255,.16),rgba(9,19,34,.35) 62%);box-shadow:0 14px 40px -28px rgba(0,0,0,.7)}
+.diff-g,.spec-l{align-items:stretch}
+
+/* Timeline / experiências: logos alinhados e com tamanho consistente */
+.exp-l{min-height:0}
+.elogo{height:auto;width:auto;object-fit:contain;object-position:left center;filter:none}
+.elogo:not(.wide){max-height:70px;max-width:96px}
+.elogo.wide{max-width:176px;max-height:40px}
+.exp-h{transition:color .3s}
+.exp-h:hover .exp-co{color:#fff}
+.exp-h:focus-visible,.cta:focus-visible,.nav a:focus-visible,.lang button:focus-visible,.ibtn:focus-visible,.chip:focus-visible{outline:2px solid var(--electric);outline-offset:3px;border-radius:12px}
+@media (max-width:700px){
+  .exp-l{flex-direction:row;align-items:center;justify-content:space-between;width:100%;gap:16px}
+  .elogo{object-position:right center;margin:0}
+  .elogo:not(.wide){max-height:52px;max-width:64px;height:52px}
+  .elogo.wide{max-width:132px;max-height:32px}
+}
+
+/* Microinterações: botões e chips */
+.cta,.chip,.tlink,.ibtn,.lang button{transition:transform .25s var(--ease),background-color .3s,border-color .3s,box-shadow .3s,color .3s}
+.cta:active,.ibtn:active{transform:scale(.97)}
+.cta.main:hover{box-shadow:0 12px 34px -12px rgba(76,141,255,.55)}
+.chip:hover{border-color:rgba(152,187,216,.6);transform:translateY(-1px)}
+.ibtn:hover{border-color:rgba(152,187,216,.6)}
+.nav a{transition:color .25s}
+
+/* Cabeçalho: proporções e bordas mais finas */
+.nav.scrolled,body.menu-open .nav{border-color:rgba(152,187,216,.14)}
+@media (prefers-reduced-motion:reduce){.cta,.chip,.tlink,.ibtn,.lang button,.exp-h{transition:none}.cta:active,.ibtn:active,.chip:hover{transform:none}}
+@media (max-width:700px){.exp{padding:30px 0}.kpis{margin-bottom:12px}}
