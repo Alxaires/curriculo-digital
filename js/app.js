@@ -48,52 +48,6 @@ function waves(n, y0, amp, gap, ph, op) {
   }
   return out;
 }
-function heroBack() {
-  return `<svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true" focusable="false">
-  <defs>
-    <linearGradient id="slab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#98BBD8" stop-opacity=".30"/><stop offset=".55" stop-color="#345A80" stop-opacity=".16"/><stop offset="1" stop-color="#091322" stop-opacity="0"/></linearGradient>
-    <linearGradient id="slabE" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#EEF3FA" stop-opacity=".55"/><stop offset="1" stop-color="#98BBD8" stop-opacity="0"/></linearGradient>
-    <linearGradient id="rib" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#162E4D" stop-opacity=".1"/><stop offset=".45" stop-color="#98BBD8" stop-opacity=".2"/><stop offset=".6" stop-color="#EEF3FA" stop-opacity=".1"/><stop offset="1" stop-color="#345A80" stop-opacity=".06"/></linearGradient>
-    <linearGradient id="ribE" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#98BBD8" stop-opacity="0"/><stop offset=".5" stop-color="#EEF3FA" stop-opacity=".75"/><stop offset="1" stop-color="#98BBD8" stop-opacity="0"/></linearGradient>
-    <linearGradient id="wv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#345A80" stop-opacity=".1"/><stop offset=".5" stop-color="#98BBD8" stop-opacity="1"/><stop offset="1" stop-color="#4C8DFF" stop-opacity=".25"/></linearGradient>
-    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#4C8DFF" stop-opacity=".30"/><stop offset="1" stop-color="#4C8DFF" stop-opacity="0"/></radialGradient>
-    <filter id="soft"><feGaussianBlur stdDeviation="14"/></filter>
-  </defs>
-  <ellipse cx="1060" cy="330" rx="640" ry="400" fill="url(#glow)"/>
-  <ellipse cx="260" cy="900" rx="520" ry="260" fill="url(#glow)" opacity=".7"/>
-  <g class="L" style="--d:10">
-    <path d="M120 140 340 90 340 760 120 820Z" fill="url(#slab)"/><path d="M120 140 120 820" stroke="url(#slabE)" stroke-width="1.5"/>
-    <path d="M1300 210 1520 160 1520 700 1300 760Z" fill="url(#slab)" opacity=".8"/><path d="M1300 210 1300 760" stroke="url(#slabE)" stroke-width="1.5"/>
-    <path d="M520 60 700 40 700 520 520 560Z" fill="url(#slab)" opacity=".55"/><path d="M520 60 520 560" stroke="url(#slabE)" stroke-width="1"/>
-  </g>
-  <g class="L" style="--d:26">
-    <path class="drift" d="M-120 820C240 560 520 960 900 700S1380 360 1760 120L1760 250C1380 480 1100 880 760 960S120 760 -120 960Z" fill="url(#rib)"/>
-    <path d="M-120 820C240 560 520 960 900 700S1380 360 1760 120" stroke="url(#ribE)" stroke-width="1.6"/>
-    <path class="drift d2" d="M700 -40C960 130 1230 90 1420 330S1520 640 1720 700L1720 780C1480 740 1330 620 1220 430S840 150 560 40Z" fill="url(#rib)" opacity=".8"/>
-    <path d="M700 -40C960 130 1230 90 1420 330S1520 640 1720 700" stroke="url(#ribE)" stroke-width="1.4"/>
-  </g>
-  <g class="L" style="--d:44" stroke-width="1">${waves(26, 640, 60, 11, .6, .62)}</g>
-  <g class="L" style="--d:50">${[[310, 700], [820, 612], [1180, 520], [1390, 586]].map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="3.2" fill="#EEF3FA"/><circle class="pulse" style="animation-delay:${i * 1.1}s" cx="${x}" cy="${y}" r="9" stroke="#98BBD8" stroke-opacity=".55"/>`).join("")}</g>
-</svg>`;
-}
-function heroFront() {
-  return `<svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" fill="none" aria-hidden="true" focusable="false">
-  <defs>
-    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#EEF3FA" stop-opacity="0"/><stop offset=".5" stop-color="#EEF3FA" stop-opacity=".42"/><stop offset="1" stop-color="#EEF3FA" stop-opacity="0"/></linearGradient>
-    <linearGradient id="fl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#98BBD8" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#4C8DFF" stop-opacity="0"/></linearGradient>
-    <filter id="gl" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
-  </defs>
-  <g class="L" style="--d:60">
-    <path d="M-60 520C260 300 620 640 960 430S1400 250 1700 330" stroke="#98BBD8" stroke-width="5" opacity=".35" filter="url(#gl)"/>
-    <path d="M-60 520C260 300 620 640 960 430S1400 250 1700 330" stroke="url(#fl)" stroke-width="2"/>
-    <path d="M-60 560C260 350 620 690 960 480S1400 310 1700 390" stroke="url(#fl)" stroke-width="1" opacity=".75"/>
-    <path d="M200 80C420 260 620 330 900 340S1300 260 1500 40" stroke="url(#fl)" stroke-width="1.4" opacity=".85"/>
-    ${[[470, 410], [760, 520], [1010, 425], [1290, 300]].map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="9" fill="#fff" opacity=".35" filter="url(#gl)"/><circle cx="${x}" cy="${y}" r="3.2" fill="#fff"/><circle class="pulse" style="animation-delay:${i * .8}s" cx="${x}" cy="${y}" r="10" stroke="#EEF3FA" stroke-opacity=".7"/>`).join("")}
-    <rect class="sweep" x="-420" y="-100" width="260" height="1000" fill="url(#beam)" transform="skewX(-18)"/>
-  </g>
-</svg>`;
-}
-
 /* ---------- Arte: capítulos (abstrata, sem dados) ---------- */
 const ART = [
   () => { /* 01 aquisição: ondas de expansão */
@@ -157,23 +111,25 @@ function logoMark(e) {
 
 function hero() {
   const [n1, ...n2] = S.nome.toUpperCase().split(" "), last = n2.join(" ");
-  const lastHtml = last === "FERNANDES" ? "FERNAN<wbr>DES" : esc(last), lastT = last === "FERNANDES" ? "FERNAN\u200bDES" : last;
-  return `<section class="hero" id="inicio" data-nav="inicio" aria-labelledby="h-name">
-    <div class="hero-art back" aria-hidden="true">${heroBack()}</div>
-    <div class="wrap hero-grid">
-      <div class="hero-meta"><span>Portfolio / CV</span><i></i><span>Product · Growth · Data · IA</span></div>
-      <div class="name-wrap"><h1 class="name" id="h-name"><span class="ln" data-t="${esc(n1)}">${esc(n1)}</span><span class="ln" data-t="${esc(lastT)}">${lastHtml}</span></h1></div>
-      <div class="hero-sig"><span class="bar"></span>
-        <p class="sig-1">Product Manager</p><p class="sig-2">Growth · ${lang === "en" ? "Data & AI" : "Dados & IA"}</p></div>
-      <div class="hero-copy"><p class="lead">${esc(S.resumoLongo[0])}</p></div>
-      <div class="hero-actions"><div class="ctas">
-          <a class="cta main" href="#trajetoria">${esc(U.ctaStory)}<i>${IC.arrow}</i></a>
-          <a class="tlink" href="#experiencia">${esc(U.ctaExp)}</a>
-          <a class="tlink" href="#cases">${esc(U.ctaCases)}</a>
-        </div>
-      <a class="scrollcue" href="#perfil" aria-label="${esc(U.scroll)}"><span>${esc(U.scroll)}</span><i></i></a></div>
+  return `<section class="hero hx" id="inicio" data-nav="inicio" aria-labelledby="h-name">
+    <div class="hx-bg" aria-hidden="true">
+      <div class="hx-beams"></div><div class="hx-glow"></div>
+      <canvas class="hx-cv back"></canvas>
+      <div class="hx-vig"></div>
     </div>
-    <div class="hero-art front" aria-hidden="true">${heroFront()}</div>
+    <canvas class="hx-cv front" aria-hidden="true"></canvas>
+    <div class="wrap hx-grid">
+      <div class="hx-top"><span class="hx-pill"><i></i>Portfolio / CV</span><span class="hx-tags">Product · Growth · Data · IA</span></div>
+      <h1 class="hx-name" id="h-name"><span class="hx-a">${esc(n1)}</span><span class="hx-b">${esc(last)}</span></h1>
+      <div class="hx-sub"><span class="bar"></span><p class="sig-1">Product Manager</p><i class="dot"></i><p class="sig-2">Growth · ${lang === "en" ? "Data & AI" : "Dados & IA"}</p></div>
+      <p class="hx-lead">${esc(S.resumoLongo[0])}</p>
+      <div class="hx-ctas">
+        <a class="cta main" href="#trajetoria">${esc(U.ctaStory)}<i>${IC.arrow}</i></a>
+        <a class="tlink" href="#experiencia">${esc(U.ctaExp)}</a>
+        <a class="tlink" href="#cases">${esc(U.ctaCases)}</a>
+      </div>
+      <a class="scrollcue hx-cue" href="#perfil" aria-label="${esc(U.scroll)}"><span>${esc(U.scroll)}</span><i></i></a>
+    </div>
   </section>`;
 }
 
@@ -250,7 +206,7 @@ function competencias() {
 
 function formacao() {
   return `<section class="sec edu" id="formacao" data-nav="formacao" aria-labelledby="h-edu"><div class="wrap grid">
-    <header class="sh"><p class="eyebrow">${esc(U.nav[5])}</p><h2 id="h-edu">${esc(U.eduH)}</h2></header>
+    <header class="sh"><p class="eyebrow">${esc(U.nav[4])}</p><h2 id="h-edu">${esc(U.eduH)}</h2></header>
     <ul class="edu-list rv">${S.formacao.map(f => `<li><span class="ei">${esc(f.i)}</span><span class="et">${esc(f.t)}</span>${f.s ? `<em class="est">${esc(f.s)}</em>` : ""}</li>`).join("")}</ul>
     <div class="langs rv"><h3 class="mini">${esc(U.langsH)}</h3>${S.idiomas.map(l => `<div class="lg"><b>${esc(l[0])}</b><span>${esc(l[1])}</span><p>${esc(l[2] || "")}</p></div>`).join("")}</div>
   </div></section>`;
@@ -272,11 +228,9 @@ function contato() {
     <p class="eyebrow">${esc(U.nav[6])}</p>
     <div class="ct-grid"><div class="ct-art" aria-hidden="true">${contactArt()}</div>
     <div class="ct-main"><h2 id="h-ct">${esc(S.nome)}</h2><p class="ct-role">${esc(U.contactSub)}</p>
-      <ul class="ct-list">
-        <li><span>${esc(U.email)}</span><a href="${mailto()}">${esc(S.email)}</a></li>
-      </ul>
-      <div class="ctas"><a class="cta main" href="${mailto()}">${IC.mail}<span>${esc(U.send)}</span></a>
-        <a class="cta" href="${esc(S.linkedin)}" target="_blank" rel="noopener">${IC.li}<span>${esc(U.connect)}</span></a>
+      <a class="ct-mail" href="${mailto()}" aria-label="${esc(U.email)}: ${esc(S.email)}">${esc(S.email)}</a>
+      <div class="ct-pill"><a class="ct-a" href="${mailto()}">${IC.mail}<span>${esc(U.send)}</span></a>
+        <a class="ct-b" href="${esc(S.linkedin)}" target="_blank" rel="noopener">${IC.li}<span>${esc(U.connect)}</span></a></div>
 </div></div></div>
     <footer class="foot"><span>© ${new Date().getFullYear()} Alex Fernandes · ${esc(U.country)}</span><a href="#inicio">${esc(U.top)} ↑</a></footer>
   </div></section>`;
@@ -308,7 +262,7 @@ function chrome() {
 }
 function render() {
   app.innerHTML = hero() + profile() + trajetoria() + experiencia() + competencias() + formacao() + cases() + contato();
-  chrome(); observe(); heroFx(); wireAcc(); wireCases();
+  chrome(); observe(); heroFx(); heroCanvas(); wireAcc(); wireCases();
 }
 function wireAcc() {
   app.querySelectorAll(".exp-h").forEach(b => b.addEventListener("click", () => {
@@ -378,6 +332,73 @@ function heroFx() {
   });
   if (fine) heroEl.addEventListener("pointerleave", () => lns.forEach(l => l.classList.remove("lit")));
 }
+/* ---------- Hero: assinatura luminosa (fitas translúcidas em canvas) ---------- */
+let hxStop = null;
+function heroCanvas() {
+  if (hxStop) { hxStop(); hxStop = null; }
+  const hero = document.getElementById("inicio"); if (!hero) return;
+  const cvs = [...hero.querySelectorAll(".hx-cv")]; if (!cvs.length) return;
+  const mobile = innerWidth < 700, dpr = Math.min(devicePixelRatio || 1, mobile ? 1.25 : 1.5);
+  let W = 0, H = 0, raf = 0, vis = true, t0 = performance.now(), mx = .6, my = .4, tx = .6, ty = .4;
+  const ctxs = cvs.map(c => c.getContext("2d"));
+  const size = () => { const r = hero.getBoundingClientRect(); W = r.width; H = r.height; cvs.forEach(c => { c.width = W * dpr; c.height = H * dpr; c.style.width = W + "px"; c.style.height = H + "px"; }); ctxs.forEach(x => x.setTransform(dpr, 0, 0, dpr, 0, 0)); };
+  size();
+  /* feixes de fitas: cada um é uma linha-guia sinuosa + N fios que se abrem, cruzam e se fecham */
+  const bundles = [
+    { n: mobile ? 30 : 64, y: .50, amp: .13, sl: -.22, f: 1.05, sp: .22, spread: .26, hue: 0, w: .8, a: .34 },
+    { n: mobile ? 18 : 40, y: .60, amp: .10, sl: .18, f: 1.5, sp: -.28, spread: .17, hue: 1, w: .7, a: .24 },
+    { n: mobile ? 10 : 24, y: .32, amp: .08, sl: -.10, f: 1.9, sp: .34, spread: .11, hue: 2, w: .6, a: .2 }
+  ];
+  const col = (h, k, a) => h === 1 ? `rgba(${120 + 60 * k | 0},${175 + 40 * k | 0},255,${a})` : h === 2 ? `rgba(${200 + 40 * k | 0},${225 + 20 * k | 0},255,${a})` : `rgba(${150 + 100 * k | 0},${195 + 50 * k | 0},255,${a})`;
+  const center = (b, u, t) => {
+    const x = u * W, ph = t * b.sp;
+    const y = H * (b.y + b.sl * (u - .5) + b.amp * Math.sin(u * b.f * Math.PI * 2 + ph) + b.amp * .45 * Math.sin(u * b.f * 4.3 + ph * 1.7 + 1.3));
+    const d = (x - mx * W), g = Math.exp(-(d * d) / (2 * (W * .12) ** 2));
+    return [x, y + (my * H - y) * .22 * g];
+  };
+  const wire = (c, b, k, t, front) => {
+    const steps = mobile ? 54 : 84;
+    c.beginPath();
+    for (let i = 0; i <= steps; i++) {
+      const u = -.08 + 1.16 * i / steps, [x, y] = center(b, u, t);
+      const env = Math.sin(u * 4.1 + t * b.sp * 1.4 + b.hue) * .5 + .5;
+      const sp = H * b.spread * (.18 + .82 * env) * (1 + .35 * Math.sin(u * 9 - t * .4));
+      const yy = y + k * sp * Math.cos(u * 3 + k * 2.4 + t * .15);
+      i ? c.lineTo(x, yy) : c.moveTo(x, yy);
+    }
+    c.stroke();
+  };
+  const draw = (now) => {
+    const t = (now - t0) / 1000; mx += (tx - mx) * .05; my += (ty - my) * .05;
+    ctxs.forEach((c, ci) => {
+      const front = ci === 1; c.clearRect(0, 0, W, H); c.globalCompositeOperation = "lighter"; c.lineCap = "round";
+      bundles.forEach((b, bi) => {
+        if (front && bi > 0) return;
+        for (let j = 0; j < b.n; j += front ? 2 : 1) {
+          const k = b.n === 1 ? 0 : (j / (b.n - 1)) * 2 - 1, e = 1 - Math.abs(k) * .6;
+          c.lineWidth = b.w * (front ? 1.15 : 1); c.strokeStyle = col(b.hue, Math.abs(k), b.a * e * (front ? .8 : 1));
+          wire(c, b, k, t, front);
+        }
+        /* fio-guia brilhante (a "assinatura") */
+        c.save(); c.shadowColor = "rgba(110,170,255,.9)"; c.shadowBlur = front ? 0 : 10; c.lineWidth = front ? 1.1 : 1.5;
+        c.strokeStyle = bi === 0 ? "rgba(235,245,255,.85)" : "rgba(160,205,255,.4)"; wire(c, b, 0, t, front); c.restore();
+      });
+      /* cometa de luz que viaja pela assinatura */
+      const b = bundles[0], u = ((t * .075) % 1.25) - .12, [x, y] = center(b, u, t), r = Math.max(W, H) * (front ? .16 : .22);
+      const g = c.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, `rgba(255,255,255,${front ? .55 : .35})`); g.addColorStop(.25, "rgba(120,175,255,.22)"); g.addColorStop(1, "rgba(76,141,255,0)");
+      c.fillStyle = g; c.fillRect(x - r, y - r, r * 2, r * 2);
+    });
+  };
+  const loop = (now) => { if (vis && !document.hidden) draw(now); raf = requestAnimationFrame(loop); };
+  const onMove = e => { const r = hero.getBoundingClientRect(); tx = (e.clientX - r.left) / r.width; ty = (e.clientY - r.top) / r.height; };
+  const io = new IntersectionObserver(es => { vis = es[0].isIntersecting; }, { threshold: 0 }); io.observe(hero);
+  const onResize = () => size();
+  addEventListener("resize", onResize);
+  if (fine && !calm) hero.addEventListener("pointermove", onMove);
+  if (calm) draw(t0 + 9000); else raf = requestAnimationFrame(loop);
+  hxStop = () => { cancelAnimationFrame(raf); io.disconnect(); removeEventListener("resize", onResize); hero.removeEventListener("pointermove", onMove); };
+}
+
 function queue() { if (tick) return; tick = true; requestAnimationFrame(() => { tick = false; if (!heroEl) return; heroEl.style.setProperty("--px", px.toFixed(3)); heroEl.style.setProperty("--py", py.toFixed(3)); heroEl.style.setProperty("--sy", Math.min(scrollY, innerHeight).toFixed(0)); }); }
 
 const burger = document.getElementById("burger"), menu = document.getElementById("menu");
