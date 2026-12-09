@@ -383,10 +383,13 @@ function heroCanvas() {
         c.save(); c.shadowColor = "rgba(110,170,255,.9)"; c.shadowBlur = front ? 0 : 10; c.lineWidth = front ? 1.1 : 1.5;
         c.strokeStyle = bi === 0 ? "rgba(235,245,255,.85)" : "rgba(160,205,255,.4)"; wire(c, b, 0, t, front); c.restore();
       });
-      /* cometa de luz que viaja pela assinatura */
-      const b = bundles[0], u = ((t * .075) % 1.25) - .12, [x, y] = center(b, u, t), r = Math.max(W, H) * (front ? .16 : .22);
-      const g = c.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, `rgba(255,255,255,${front ? .55 : .35})`); g.addColorStop(.25, "rgba(120,175,255,.22)"); g.addColorStop(1, "rgba(76,141,255,0)");
+      /* cometa dourado que viaja pela assinatura */
+      const b = bundles[0], u = ((t * .075) % 1.25) - .12, [x, y] = center(b, u, t), r = Math.max(W, H) * (front ? .07 : .12);
+      const g = c.createRadialGradient(x, y, 0, x, y, r);
+      g.addColorStop(0, `rgba(255,236,190,${front ? .8 : .6})`); g.addColorStop(.18, "rgba(255,190,100,.42)"); g.addColorStop(.5, "rgba(255,140,50,.14)"); g.addColorStop(1, "rgba(255,120,40,0)");
       c.fillStyle = g; c.fillRect(x - r, y - r, r * 2, r * 2);
+      c.save(); c.shadowColor = "rgba(255,170,70,1)"; c.shadowBlur = 18; c.fillStyle = "#fff4dc";
+      c.beginPath(); c.arc(x, y, front ? 3.2 : 4, 0, Math.PI * 2); c.fill(); c.restore();
     });
   };
   const loop = (now) => { if (vis && !document.hidden) draw(now); raf = requestAnimationFrame(loop); };

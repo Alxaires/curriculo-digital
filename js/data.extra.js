@@ -45,8 +45,8 @@ window.SITE_X = {
       { t: "Graduação em Gestão de Marketing", i: "UGF", s: "" }
     ],
     idiomas: [
-      ["Inglês", "B2 · Intermediário superior", "Boa comunicação oral e escrita, participação em reuniões profissionais e compreensão de documentos técnicos."],
-      ["Espanhol", "B2 · Intermediário superior", "Boa comunicação oral e escrita, compreensão de textos e participação em conversas e reuniões profissionais."]
+      ["Inglês", "Avançado · C1"],
+      ["Espanhol", "Avançado · C1"]
     ],
     telefone: "21 - 98382-2720"
   },
@@ -79,8 +79,8 @@ window.SITE_X = {
       { t: "Bachelor's degree in Marketing Management", i: "UGF", s: "" }
     ],
     idiomas: [
-      ["English", "B2 · Upper intermediate", "Good spoken and written communication, participation in professional meetings and understanding of technical documents."],
-      ["Spanish", "B2 · Upper intermediate", "Good spoken and written communication, reading comprehension and participation in professional conversations and meetings."]
+      ["English", "Advanced · C1"],
+      ["Spanish", "Advanced · C1"]
     ],
     telefone: "21 - 98382-2720"
   }
