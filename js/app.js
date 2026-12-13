@@ -232,7 +232,7 @@ function contato() {
       <div class="ct-pill"><a class="ct-a" href="${mailto()}">${IC.mail}<span>${esc(U.send)}</span></a>
         <a class="ct-b" href="${esc(S.linkedin)}" target="_blank" rel="noopener">${IC.li}<span>${esc(U.connect)}</span></a></div>
 </div></div></div>
-    <footer class="foot"><span>© ${new Date().getFullYear()} Alex Fernandes · ${esc(U.country)}</span><a href="#inicio">${esc(U.top)} ↑</a></footer>
+    <footer class="foot"><span>© ${new Date().getFullYear()} Alex Fernandes · ${esc(U.country)}</span><a href="#inicio">${esc(U.top)} ↑</a><p class="foot-note">${esc(U.euNote)}</p></footer>
   </div></section>`;
 }
 
