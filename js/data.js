@@ -12,6 +12,7 @@ window.SITE = {
     subtitulo: "Mais de 15 anos de experiência em uma trajetória que conecta marketing digital, dados, growth, monetização e estratégia de produto.",
     capitulos: [
       { n: "01", icone: "alvo", titulo: "Marketing Digital & Aquisição",
+        pos: "Estratégia de aquisição combinando canais pagos e orgânicos, SEO, inteligência de dados e otimização de conversão para impulsionar crescimento sustentável e geração de valor.", posChips: ["SEO", "Mídia paga", "Tráfego orgânico"],
         tag: "O começo da jornada: aprender a atrair usuários e gerar resultados.",
         desc: "Minha carreira começou em uma agência de marketing de performance, atuando com campanhas digitais, mídia e aquisição de usuários.",
         destaques: ["Google Ads e mídia digital", "Planejamento e gestão de campanhas", "Estratégias de performance e aquisição", "Conversão e análise de resultados"],
@@ -161,6 +162,7 @@ window.SITE_EN = {
     subtitulo: "More than 15 years of experience in a career that connects digital marketing, data, growth, monetization and product strategy.",
     capitulos: [
       { titulo: "Digital Marketing & Acquisition",
+        pos: "Acquisition strategy combining paid and organic channels, SEO, data intelligence and conversion optimization to drive sustainable growth and value creation.", posChips: ["SEO", "Paid media", "Organic traffic"],
         tag: "Where the journey began: learning to attract users and deliver results.",
         desc: "My career started at a performance marketing agency, working with digital campaigns, media and user acquisition.",
         destaques: ["Google Ads and digital media", "Campaign planning and management", "Performance and acquisition strategies", "Conversion and results analysis"],

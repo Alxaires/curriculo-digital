@@ -150,6 +150,7 @@ function chapter(c, i) {
     <h3 class="ch-t">${esc(c.titulo)}</h3>
     <p class="ch-tag">${esc(c.tag)}</p>
     <p class="ch-desc">${esc(c.desc)}</p>
+    ${c.pos ? `<div class="ch-pos"><p>${esc(c.pos)}</p>${c.posChips ? `<ul aria-hidden="true">${c.posChips.map(x => `<li>${esc(x)}</li>`).join('<li class="pl">+</li>')}</ul>` : ""}</div>` : ""}
     <h4 class="mini">${esc(U.developed)}</h4>
     <ul class="ch-list">${c.destaques.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
     ${res}
@@ -339,7 +340,7 @@ function heroCanvas() {
   const hero = document.getElementById("inicio"); if (!hero) return;
   const cvs = [...hero.querySelectorAll(".hx-cv")]; if (!cvs.length) return;
   const mobile = innerWidth < 700, dpr = Math.min(devicePixelRatio || 1, mobile ? 1.25 : 1.5);
-  let W = 0, H = 0, raf = 0, vis = true, t0 = performance.now(), mx = .6, my = .4, tx = .6, ty = .4;
+  let W = 0, H = 0, raf = 0, vis = true, lod = 1, gap = mobile ? 33 : 0, last = 0, avg = 0, nf = 0, t0 = performance.now(), mx = .6, my = .4, tx = .6, ty = .4;
   const ctxs = cvs.map(c => c.getContext("2d"));
   const size = () => { const r = hero.getBoundingClientRect(); W = r.width; H = r.height; cvs.forEach(c => { c.width = W * dpr; c.height = H * dpr; c.style.width = W + "px"; c.style.height = H + "px"; }); ctxs.forEach(x => x.setTransform(dpr, 0, 0, dpr, 0, 0)); };
   size();
@@ -357,7 +358,7 @@ function heroCanvas() {
     return [x, y + (my * H - y) * .22 * g];
   };
   const wire = (c, b, k, t, front) => {
-    const steps = mobile ? 54 : 84;
+    const steps = Math.round((mobile ? 54 : 84) / (lod > 1 ? 1.6 : 1));
     c.beginPath();
     for (let i = 0; i <= steps; i++) {
       const u = -.08 + 1.16 * i / steps, [x, y] = center(b, u, t);
@@ -374,7 +375,7 @@ function heroCanvas() {
       const front = ci === 1; c.clearRect(0, 0, W, H); c.globalCompositeOperation = "lighter"; c.lineCap = "round";
       bundles.forEach((b, bi) => {
         if (front && bi > 0) return;
-        for (let j = 0; j < b.n; j += front ? 2 : 1) {
+        for (let j = 0; j < b.n; j += (front ? 2 : 1) * lod) {
           const k = b.n === 1 ? 0 : (j / (b.n - 1)) * 2 - 1, e = 1 - Math.abs(k) * .6;
           c.lineWidth = b.w * (front ? 1.15 : 1); c.strokeStyle = col(b.hue, Math.abs(k), b.a * e * (front ? .8 : 1));
           wire(c, b, k, t, front);
@@ -392,7 +393,14 @@ function heroCanvas() {
       c.beginPath(); c.arc(x, y, front ? 3.2 : 4, 0, Math.PI * 2); c.fill(); c.restore();
     });
   };
-  const loop = (now) => { if (vis && !document.hidden) draw(now); raf = requestAnimationFrame(loop); };
+  /* adaptativo: se o aparelho for lento, reduz fios e taxa de quadros (visual idêntico em aparelhos bons) */
+  const loop = (now) => {
+    raf = requestAnimationFrame(loop);
+    if (!vis || document.hidden || now - last < gap) return;
+    last = now; const a = performance.now(); draw(now); const d = performance.now() - a;
+    avg = avg ? avg * .9 + d * .1 : d;
+    if (++nf > 40 && avg > 9) { nf = 0; avg = 0; if (lod < 2) lod = 2; else if (gap < 50) gap = 50; }
+  };
   const onMove = e => { const r = hero.getBoundingClientRect(); tx = (e.clientX - r.left) / r.width; ty = (e.clientY - r.top) / r.height; };
   const io = new IntersectionObserver(es => { vis = es[0].isIntersecting; }, { threshold: 0 }); io.observe(hero);
   const onResize = () => size();
