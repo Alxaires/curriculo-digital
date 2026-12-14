@@ -40,7 +40,9 @@ window.SITE_X = {
     /* Ferramentas do PDF que não estavam em data.js */
     ferramentasExtra: { "Analytics e dados": ["Snowflake"], "IA aplicada": ["LLMs", "Make", "n8n", "Cursor"] },
     formacao: [
-      { t: "MBA: Product Management & Growth Leadership", i: "FIAP", s: "cursando" },
+      { t: "Pós-graduação Lato Sensu em IA e Negócios: Estratégia, Inovação e Resultados", i: "PUC-Rio", s: "cursando" },
+      { t: "Pós-graduação em Digital Product Management — Estratégia, Liderança e Criação de Produtos com IA", i: "FIAP", s: "cursando" },
+      { t: "Curso (48 hrs): Big Data & Data Science", i: "FGV", s: "" },
       { t: "Pós-graduação em Marketing Digital", i: "ESPM", s: "" },
       { t: "Graduação em Gestão de Marketing", i: "UGF", s: "" }
     ],
@@ -74,7 +76,9 @@ window.SITE_X = {
       ["AI Product Development", "LLMs, product prototyping, AI-assisted Product Discovery, workflow automation, AI agents, Make, n8n, Cursor and assisted-development tools."]
     ],
     formacao: [
-      { t: "MBA: Product Management & Growth Leadership", i: "FIAP", s: "in progress" },
+      { t: "Lato Sensu Postgraduate Program in AI and Business: Strategy, Innovation and Results", i: "PUC-Rio", s: "in progress" },
+      { t: "Postgraduate Program in Digital Product Management — Strategy, Leadership and AI Product Creation", i: "FIAP", s: "in progress" },
+      { t: "Course (48 hrs): Big Data & Data Science", i: "FGV", s: "" },
       { t: "Postgraduate degree in Digital Marketing", i: "ESPM", s: "" },
       { t: "Bachelor's degree in Marketing Management", i: "UGF", s: "" }
     ],
