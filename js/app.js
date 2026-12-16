@@ -119,9 +119,9 @@ function hero() {
     </div>
     <canvas class="hx-cv front" aria-hidden="true"></canvas>
     <div class="wrap hx-grid">
-      <div class="hx-top"><span class="hx-pill"><i></i>Portfolio / CV</span><span class="hx-tags">Product · Growth · Data · IA</span></div>
+      <div class="hx-top"><span class="hx-pill"><i></i>Portfolio / CV</span><span class="hx-tags">Product · Growth · ${lang === "en" ? "Monetization" : "Monetização"} · Analytics</span></div>
       <h1 class="hx-name" id="h-name"><span class="hx-a">${esc(n1)}</span><span class="hx-b">${esc(last)}</span></h1>
-      <div class="hx-sub"><span class="bar"></span><p class="sig-1">Product Manager</p><i class="dot"></i><p class="sig-2">Growth · ${lang === "en" ? "Data & AI" : "Dados & IA"}</p></div>
+      <div class="hx-sub"><span class="bar"></span><p class="sig-1">Product Manager</p><i class="dot"></i><p class="sig-2">${lang === "en" ? "Growth · Monetization · Product Analytics" : "Growth · Monetização · Product Analytics"}</p></div>
       <p class="hx-lead">${esc(S.resumoLongo[0])}</p>
       <div class="hx-ctas">
         <a class="cta main" href="#trajetoria">${esc(U.ctaStory)}<i>${IC.arrow}</i></a>

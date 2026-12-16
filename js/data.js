@@ -5,7 +5,7 @@
    =========================================================== */
 window.SITE = {
   nome: "Alex Fernandes",
-  cargo: "Product Manager · Growth, Dados e Monetização",
+  cargo: "Product Manager · Growth, Monetização e Product Analytics",
   resumo: "Profissional de Produto com mais de 15 anos de experiência em produtos digitais, growth, analytics e monetização, com passagem por Globo e Oi. Conecto estratégia de produto, comportamento do usuário e objetivos de negócio para identificar oportunidades, orientar prioridades e impulsionar resultados.",
   historia: {
     titulo: "De atrair usuários a construir produtos que geram valor.",
@@ -67,7 +67,7 @@ window.SITE = {
   experiencia: [
     { logo: "", empresa: "Consultor / Product Builder", cargo: "Projetos independentes e produtos próprios", periodo: "05/2023 – atual", itens: [
       "Definição de estratégias de produto e identificação de oportunidades de crescimento para negócios digitais, com análise de dados comportamentais, indicadores de performance e objetivos de negócio para orientar decisões e priorizar iniciativas",
-      "Otimização de conversão em e-commerce: análise de jornadas, identificação de pontos de fricção e melhorias na experiência do usuário, com aumento reportado de 15% na conversão em um dos projetos",
+      "Otimização de conversão em e-commerce: análise de jornadas, identificação de pontos de fricção e melhorias na experiência do usuário, com aumento de 15% na conversão em um dos projetos",
       "Soluções de automação comercial com Inteligência Artificial, com foco em qualificação de leads, otimização de processos e eficiência operacional",
       "Estruturação de KPIs, métricas de produto e dashboards analíticos para acompanhamento de performance e apoio à tomada de decisão",
       "Desenvolvimento de produtos digitais próprios, da proposta de valor e Product Discovery à prototipagem, definição de funcionalidades e exploração de modelos de monetização",
@@ -77,7 +77,7 @@ window.SITE = {
       "Liderança da estratégia de produto e do roadmap de monetização de SporTV, Cartola, Combate e Home do ge, conectando oportunidades comerciais, necessidades dos anunciantes e viabilidade técnica",
       "Novos formatos publicitários, projetos especiais e iniciativas de patrocínio, contribuindo para a geração de mais de R$ 30 milhões em receita",
       "Gestão e priorização de iniciativas com squads multidisciplinares, articulando stakeholders de comercial, tecnologia, produto e operações",
-      "Iniciativas de monetização e formatos omnichannel para o Cartola FC, ampliando o potencial de exploração comercial e o aproveitamento do inventário publicitário",
+      "Iniciativas de monetização e formatos omnichannel para o Cartola FC, em um produto que registrou mais de 1 bilhão de pageviews em três meses, ampliando o potencial de exploração comercial e o aproveitamento do inventário publicitário",
       "Análise de audiência, comportamento dos usuários e performance de produtos via GA4/GAU, identificando oportunidades de monetização e fundamentando novos pacotes de patrocínio",
       "Acompanhamento de entrega de mídia, performance de campanhas, ROI e resultados comerciais, apoiando decisões estratégicas, satisfação dos anunciantes e recompra"
     ]},
@@ -88,23 +88,23 @@ window.SITE = {
       "Atuação com equipes multidisciplinares para aprimorar mensuração, inteligência analítica e uso de dados na tomada de decisão"
     ]},
     { logo: "assets/img/logos/infoglobo.png", logoWide: true, empresa: "Infoglobo", cargo: "Analista do Comportamento do Usuário e Growth", periodo: "01/2021 – 06/2021", cases: ["o-globo"], itens: [
-      "Identificação e priorização de oportunidades de crescimento por meio de comportamento dos usuários, jornadas de navegação e indicadores de conversão, com aumento reportado de 13% no volume de assinantes",
+      "Identificação e priorização de oportunidades de crescimento por meio de comportamento dos usuários, jornadas de navegação e indicadores de conversão, com aumento de 13% no volume de assinantes",
       "Análise de funis de conversão e comportamento de audiência para encontrar pontos de abandono e melhorar a experiência de assinatura",
       "Dashboards, indicadores de produto e análises de performance para diferentes marcas e plataformas, com recomendações para Produto, Conteúdo e Negócio",
       "Definição e acompanhamento de KPIs de conversão, audiência e engajamento, apoiando decisões orientadas por dados e iniciativas de Growth",
       "Análises para identificar oportunidades de experimentação e evolução contínua das plataformas digitais"
     ]},
-    { logo: "assets/img/logos/oi.png", empresa: "Oi", cargo: "Especialista Web Analytics / Product Manager", periodo: "04/2016 – 04/2020", cases: ["oi-play"], itens: [
+    { logo: "assets/img/logos/oi.png", empresa: "Oi", cargo: "Product Owner · Web Analytics e Produtos Digitais", periodo: "04/2016 – 04/2020", cases: ["oi-play"], itens: [
       "Gestão de produtos digitais e estratégia de Web Analytics, com responsabilidades de Product Owner: priorização de iniciativas, organização de backlog e direcionamento de entregas com foco em valor e retorno sobre investimento",
       "Planos de tracking, arquitetura de dados e dashboards analíticos para monitorar indicadores e apoiar decisões de Produto, Tecnologia e Negócio",
-      "Análises de comportamento, testes A/B e otimização de jornadas digitais no Oi Play, com resultados reportados de +8% em conversão e mais de 12% de crescimento em usuários ativos",
+      "Análises de comportamento, testes A/B e otimização de jornadas digitais no Oi Play, com +8% em conversão e mais de 12% de crescimento em usuários ativos",
       "Análise de indicadores de performance e experiência do usuário para reduzir pontos de fricção e orientar a evolução dos produtos",
       "Integração entre dados, tecnologia e estratégia de produto na priorização e melhoria contínua do Oi Play e do Minha Oi"
     ]},
     { logo: "assets/img/logos/africa.png", empresa: "Agência África / DM9", cargo: "Analista de Business Intelligence", periodo: "10/2012 – 12/2013", cases: ["anistia-internacional"], itens: [
       "Análise de campanhas digitais, comportamento de usuários, jornadas e funis de conversão, com foco em aquisição, performance, ROI e experiência do usuário",
       "Planos de tracking, relatórios analíticos e benchmarks para acompanhar indicadores e apoiar decisões estratégicas",
-      "Reestruturação do tracking, formulário e página do IBMEC, com aumento reportado de 15% na geração de leads",
+      "Reestruturação do tracking, formulário e página do IBMEC, com aumento de 15% na geração de leads",
       "Mensuração de resultados da campanha Tweet Censurado, da Anistia Internacional, projeto reconhecido e premiado em Cannes"
     ]},
     { logo: "", empresa: "Experiências anteriores", cargo: "Compra-fácil.com · Assurê Seguros", periodo: "2008 – 2012", itens: [
@@ -155,7 +155,7 @@ window.CASES = [
    A estrutura é a mesma de window.SITE; só os textos mudam.
    =========================================================== */
 window.SITE_EN = {
-  cargo: "Product Manager · Growth, Data and Monetization",
+  cargo: "Product Manager · Growth, Monetization and Product Analytics",
   resumo: "Product professional with more than 15 years of experience in digital products, growth, analytics and monetization, with experience at Globo and Oi. I connect product strategy, user behavior and business goals to identify opportunities, guide priorities and drive results.",
   historia: {
     titulo: "From attracting users to building products that create value.",
@@ -210,7 +210,7 @@ window.SITE_EN = {
   experiencia: [
     { empresa: "Consultant / Product Builder", cargo: "Independent projects and own products", periodo: "05/2023 – present", itens: [
       "Definition of product strategies and identification of growth opportunities for digital businesses, using behavioral data analysis, performance indicators and business goals to guide decisions and prioritize initiatives",
-      "E-commerce conversion optimization: journey analysis, identification of friction points and user experience improvements, with a reported 15% increase in conversion in one of the projects",
+      "E-commerce conversion optimization: journey analysis, identification of friction points and user experience improvements, with a 15% increase in conversion in one of the projects",
       "Commercial automation solutions with Artificial Intelligence, focused on lead qualification, process optimization and operational efficiency",
       "Structuring of KPIs, product metrics and analytical dashboards to track performance and support decision-making",
       "Development of own digital products, from value proposition and Product Discovery to prototyping, feature definition and exploration of monetization models",
@@ -220,7 +220,7 @@ window.SITE_EN = {
       "Leadership of product strategy and the monetization roadmap for SporTV, Cartola, Combate and the ge Home, connecting commercial opportunities, advertiser needs and technical feasibility",
       "New advertising formats, special projects and sponsorship initiatives, contributing to the generation of more than R$ 30 million in revenue",
       "Management and prioritization of initiatives with multidisciplinary squads, coordinating stakeholders from commercial, technology, product and operations",
-      "Monetization initiatives and omnichannel formats for Cartola FC, expanding commercial exploitation potential and the use of advertising inventory",
+      "Monetization initiatives and omnichannel formats for Cartola FC, a product that recorded more than 1 billion pageviews in three months, expanding commercial exploitation potential and the use of advertising inventory",
       "Analysis of audience, user behavior and product performance via GA4/GAU, identifying monetization opportunities and supporting new sponsorship packages",
       "Tracking of media delivery, campaign performance, ROI and commercial results, supporting strategic decisions, advertiser satisfaction and repurchase"
     ]},
@@ -231,23 +231,23 @@ window.SITE_EN = {
       "Work with multidisciplinary teams to improve measurement, analytical intelligence and the use of data in decision-making"
     ]},
     { cargo: "User Behavior and Growth Analyst", periodo: "01/2021 – 06/2021", itens: [
-      "Identification and prioritization of growth opportunities through user behavior, browsing journeys and conversion indicators, with a reported 13% increase in subscriber volume",
+      "Identification and prioritization of growth opportunities through user behavior, browsing journeys and conversion indicators, with a 13% increase in subscriber volume",
       "Analysis of conversion funnels and audience behavior to find drop-off points and improve the subscription experience",
       "Dashboards, product indicators and performance analyses for different brands and platforms, with recommendations for Product, Content and Business",
       "Definition and tracking of conversion, audience and engagement KPIs, supporting data-driven decisions and Growth initiatives",
       "Analyses to identify experimentation opportunities and the continuous evolution of digital platforms"
     ]},
-    { cargo: "Web Analytics Specialist / Product Manager", periodo: "04/2016 – 04/2020", itens: [
+    { cargo: "Product Owner · Web Analytics and Digital Products", periodo: "04/2016 – 04/2020", itens: [
       "Management of digital products and Web Analytics strategy, with Product Owner responsibilities: prioritization of initiatives, backlog organization and direction of deliveries focused on value and return on investment",
       "Tracking plans, data architecture and analytical dashboards to monitor indicators and support decisions by Product, Technology and Business",
-      "Behavior analyses, A/B tests and optimization of digital journeys on Oi Play, with reported results of +8% in conversion and more than 12% growth in active users",
+      "Behavior analyses, A/B tests and optimization of digital journeys on Oi Play, with +8% in conversion and more than 12% growth in active users",
       "Analysis of performance and user experience indicators to reduce friction points and guide the evolution of products",
       "Integration of data, technology and product strategy in the prioritization and continuous improvement of Oi Play and Minha Oi"
     ]},
     { cargo: "Business Intelligence Analyst", periodo: "10/2012 – 12/2013", itens: [
       "Analysis of digital campaigns, user behavior, journeys and conversion funnels, focused on acquisition, performance, ROI and user experience",
       "Tracking plans, analytical reports and benchmarks to monitor indicators and support strategic decisions",
-      "Restructuring of tracking, form and page for IBMEC, with a reported 15% increase in lead generation",
+      "Restructuring of tracking, form and page for IBMEC, with a 15% increase in lead generation",
       "Measurement of results for the Tweet Censurado campaign, for Amnesty International, a project recognized and awarded at Cannes"
     ]},
     { empresa: "Previous experience", cargo: "Compra-fácil.com · Assurê Seguros", periodo: "2008 – 2012", itens: [
@@ -275,14 +275,14 @@ window.SITE_EN = {
 
 /* Textos fixos da interface (menu, títulos de seção, botões) */
 window.I18N = {
-  pt: { triad: ["Negócio", "Usuário", "Dados"], navCv: "Currículo", navCases: "Cases", country: "Brasil", docTitle: "Produto, Growth e Monetização",
+  pt: { triad: ["Negócio", "Usuário", "Dados"], navCv: "Currículo", navCases: "Cases", country: "Brasil", docTitle: "Produto, Growth, Monetização e Product Analytics",
     passed: "Passagens por", chapter: "Capítulo", caseLbl: "Case", openCase: "Acessar case",
     h2story: "Minha trajetória em cinco capítulos", h2resumo: "Dados, produto e receita: uma trajetória orientada a resultado",
     h2exp: "Onde gerei impacto: da análise à decisão de negócio", h2skills: "Competências que transformam dados em crescimento",
     h2tools: "O stack por trás de cada decisão estratégica", h2edu: "Formação acadêmica e idiomas", h2contact: "Aberto a novas oportunidades, vamos conversar?",
     specs: "Especialidades", diffs: "Diferenciais", send: "Falar por e-mail", connect: "Conectar",
     casesTitle: "Cases de impacto em produto, growth e monetização", casesSub: "Projetos onde estratégia, dados e produto viraram resultado." },
-  en: { triad: ["Business", "User", "Data"], navCv: "Resume", navCases: "Cases", country: "Brazil", docTitle: "Product, Growth and Monetization",
+  en: { triad: ["Business", "User", "Data"], navCv: "Resume", navCases: "Cases", country: "Brazil", docTitle: "Product, Growth, Monetization and Product Analytics",
     passed: "Experience at", chapter: "Chapter", caseLbl: "Case", openCase: "Open case",
     h2story: "My career in five chapters", h2resumo: "Data, product and revenue: a results-driven career",
     h2exp: "Where I made an impact: from analysis to business decisions", h2skills: "Skills that turn data into growth",

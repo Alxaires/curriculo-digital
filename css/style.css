@@ -959,3 +959,7 @@ body{background:var(--bg0)}
 .edu-list .ei{font:800 clamp(1rem,1.25vw,1.2rem) var(--display);letter-spacing:.06em;background:linear-gradient(120deg,#fff,var(--silver) 70%,var(--electric,#4C8DFF));-webkit-background-clip:text;background-clip:text;color:transparent}
 @media (max-width:700px){.edu-list li{grid-template-columns:1fr auto}.edu-list .ei{grid-column:1/-1;font-size:1.05rem}}
 @media (max-width:700px){.edu-list .est{grid-column:1/-1;justify-self:start;margin-top:6px}}
+#prerender{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* círculos Negócio · Usuário · Dados: um pouco menores */
+.venn{width:min(620px,90vw);margin-top:clamp(32px,5vw,64px)}
+@media (max-width:700px){.venn{width:88%}}

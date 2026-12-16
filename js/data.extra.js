@@ -14,7 +14,7 @@ window.SITE_X = {
   pt: {
     resumoCompleto: [
       "Atuação na definição de estratégia de produto, roadmaps, priorização, Product Discovery, Product Analytics e liderança de squads multidisciplinares, conectando objetivos de negócio às necessidades dos usuários para construir produtos escaláveis e orientados por dados.",
-      "Experiência em iniciativas de monetização que geraram mais de R$ 30 milhões em receita, otimizações associadas a aumento de 13% no volume de assinantes e evolução de produtos digitais com ganhos de conversão e usuários ativos. Conhecimento em Product Discovery, Product Analytics, experimentação, dados e liderança de iniciativas multidisciplinares. Atualmente, desenvolvo produtos próprios e exploro aplicações de IA generativa em discovery, análise e automação."
+      "Experiência em iniciativas de monetização que geraram mais de R$ 30 milhões em receita, otimizações com aumento de 13% no volume de assinantes e evolução de produtos digitais com ganhos de conversão e usuários ativos. Conhecimento em Product Discovery, Product Analytics, experimentação, dados e liderança de iniciativas multidisciplinares. Atualmente, desenvolvo produtos próprios e exploro aplicações de IA generativa em discovery, análise e automação."
     ],
     capEmpresas: [["Admira Web"], ["Compra-facil.com", "África", "Oi"], ["Infoglobo", "Globo"], ["Globo", "Oi"], []],
     /* Resultados reportados em cada experiência (mesma ordem de SITE.experiencia) — todos citados nos textos originais */
@@ -55,7 +55,7 @@ window.SITE_X = {
   en: {
     resumoCompleto: [
       "My work spans product strategy, roadmaps, prioritization, Product Discovery, Product Analytics and leading multidisciplinary squads, connecting business goals to user needs to build scalable, data-driven products.",
-      "Experience in monetization initiatives that generated more than R$ 30 million in revenue, optimizations associated with a 13% increase in subscriber volume, and the evolution of digital products with gains in conversion and active users. Knowledge of Product Discovery, Product Analytics, experimentation, data and leadership of multidisciplinary initiatives. Today I develop my own products and explore applications of generative AI in discovery, analysis and automation."
+      "Experience in monetization initiatives that generated more than R$ 30 million in revenue, optimizations with a 13% increase in subscriber volume, and the evolution of digital products with gains in conversion and active users. Knowledge of Product Discovery, Product Analytics, experimentation, data and leadership of multidisciplinary initiatives. Today I develop my own products and explore applications of generative AI in discovery, analysis and automation."
     ],
     expResultados: [
       [["+15%", "conversion in e-commerce, in one of the projects"]],
@@ -100,7 +100,7 @@ window.I18N_X = {
     profile: "Perfil", resumeH: "Resumo profissional", skillsH: "Competências técnicas · Stack & métodos", keySkills: "Competências-chave",
     toolsH: "Ferramentas & stack", impactH: "Resultados profissionais", impactSub: "Indicadores reportados ao longo da carreira.",
     years: "Anos de experiência", yearsSub: "em produtos digitais, growth, analytics e monetização.",
-    eduH: "Formação & idiomas", langsH: "Idiomas", contactH: "Contato", contactSub: "Product Manager · Growth · Dados & IA",
+    eduH: "Formação & idiomas", langsH: "Idiomas", contactH: "Contato", contactSub: "Product Manager · Growth · Monetização · Product Analytics",
     phone: "Telefone", email: "E-mail", download: "Baixar currículo (PDF)", top: "Voltar ao início",
     related: "Empresas relacionadas", developed: "Competências desenvolvidas", reported: "Resultados reportados", more: "Outros resultados reportados",
     casesH: "Cases", casesIntro: "Apresentações completas dos projetos, abertas em PDF.", inCompany: "Atuação em", open: "Acessar case",
@@ -115,7 +115,7 @@ window.I18N_X = {
     profile: "Profile", resumeH: "Professional summary", skillsH: "Technical skills · Stack & methods", keySkills: "Key skills",
     toolsH: "Tools & stack", impactH: "Professional results", impactSub: "Reported indicators across my career.",
     years: "Years of experience", yearsSub: "in digital products, growth, analytics and monetization.",
-    eduH: "Education & languages", langsH: "Languages", contactH: "Contact", contactSub: "Product Manager · Growth · Data & AI",
+    eduH: "Education & languages", langsH: "Languages", contactH: "Contact", contactSub: "Product Manager · Growth · Monetization · Product Analytics",
     phone: "Phone", email: "Email", download: "Download resume (PDF)", top: "Back to top",
     related: "Related companies", developed: "Skills developed", reported: "Reported results", more: "Other reported results",
     casesH: "Cases", casesIntro: "Full project presentations, opened as PDF.", inCompany: "Role at", open: "Open case",
