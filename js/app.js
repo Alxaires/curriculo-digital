@@ -230,6 +230,7 @@ function contato() {
     <div class="ct-grid"><div class="ct-art" aria-hidden="true">${contactArt()}</div>
     <div class="ct-main"><h2 id="h-ct">${esc(S.nome)}</h2><p class="ct-role">${esc(U.contactSub)}</p>
       <a class="ct-mail" href="${mailto()}" aria-label="${esc(U.email)}: ${esc(S.email)}">${esc(S.email)}</a>
+      <div class="ct-open"><p>${esc(U.openH)}</p><ul>${U.openAreas.map(a => `<li>${esc(a)}</li>`).join("")}</ul></div>
       <div class="ct-pill"><a class="ct-a" href="${mailto()}">${IC.mail}<span>${esc(U.send)}</span></a>
         <a class="ct-b" href="${esc(S.linkedin)}" target="_blank" rel="noopener">${IC.li}<span>${esc(U.connect)}</span></a></div>
 </div></div></div>

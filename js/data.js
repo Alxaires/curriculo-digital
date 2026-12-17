@@ -107,9 +107,8 @@ window.SITE = {
       "Reestruturação do tracking, formulário e página do IBMEC, com aumento de 15% na geração de leads",
       "Mensuração de resultados da campanha Tweet Censurado, da Anistia Internacional, projeto reconhecido e premiado em Cannes"
     ]},
-    { logo: "", empresa: "Experiências anteriores", cargo: "Compra-fácil.com · Assurê Seguros", periodo: "2008 – 2012", itens: [
-      "Compra-fácil.com: Analista de métricas (01/2012 – 10/2012)",
-      "Assurê Seguros: Coordenador de Marketing Digital (06/2008 – 12/2010)"
+    { logo: "", empresa: "Experiências anteriores", cargo: "Compra-fácil.com · Assurê Seguros", periodo: "", itens: [
+      "Compra-fácil.com: Analista de métricas · Assurê Seguros: Coordenador de Marketing Digital"
     ]}
   ],
   competencias: [
@@ -250,9 +249,8 @@ window.SITE_EN = {
       "Restructuring of tracking, form and page for IBMEC, with a 15% increase in lead generation",
       "Measurement of results for the Tweet Censurado campaign, for Amnesty International, a project recognized and awarded at Cannes"
     ]},
-    { empresa: "Previous experience", cargo: "Compra-fácil.com · Assurê Seguros", periodo: "2008 – 2012", itens: [
-      "Compra-fácil.com: Metrics Analyst (01/2012 – 10/2012)",
-      "Assurê Seguros: Digital Marketing Coordinator (06/2008 – 12/2010)"
+    { empresa: "Previous experience", cargo: "Compra-fácil.com · Assurê Seguros", periodo: "", itens: [
+      "Compra-fácil.com: Metrics Analyst · Assurê Seguros: Digital Marketing Coordinator"
     ]}
   ],
   competencias: [

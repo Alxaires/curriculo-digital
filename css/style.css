@@ -963,3 +963,11 @@ body{background:var(--bg0)}
 /* círculos Negócio · Usuário · Dados: um pouco menores */
 .venn{width:min(620px,90vw);margin-top:clamp(32px,5vw,64px)}
 @media (max-width:700px){.venn{width:88%}}
+.per:empty{display:none}
+.exp.prev .exp-list li{text-wrap:balance}
+
+/* Contato: áreas de interesse */
+.ct-open{margin:clamp(18px,2.4vw,28px) 0 clamp(20px,2.6vw,30px);max-width:640px}
+.ct-open p{margin:0 0 10px;font:600 .74rem var(--text);letter-spacing:.16em;text-transform:uppercase;color:var(--silver)}
+.ct-open ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.ct-open li{padding:6px 13px;border-radius:999px;border:1px solid rgba(150,195,255,.28);background:rgba(76,141,255,.1);color:var(--ice);font:500 .86rem var(--text);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
