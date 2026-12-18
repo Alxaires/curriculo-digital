@@ -193,15 +193,20 @@ function experiencia() {
     <header class="sh"><p class="eyebrow">${esc(U.nav[2])}</p><h2 id="h-exp">${esc(U.h2exp)}</h2></header><div class="explist">${rows}</div></div></section>`;
 }
 
+/* "A, B e C." -> ["A","B","C"] (mesma redação, apresentada em bullets) */
+function splitList(str) {
+  const parts = String(str).replace(/\.$/, "").split(/,\s+/), conj = lang === "en" ? " and " : " e ";
+  const last = parts.pop(), k = last.indexOf(conj);
+  return k > 0 ? [...parts, last.slice(0, k), last.slice(k + conj.length)] : [...parts, last];
+}
+
 function competencias() {
   const tools = Object.entries(S.ferramentas).map(([k, v]) => `<div class="tgroup rv"><h4>${esc(k)}</h4><ul class="tools">${v.map(t => {
     const ic = TOOL_ICON[t]; return `<li class="tool">${ic ? `<i style="--ic:url(../assets/img/tools/${ic}.svg)" aria-hidden="true"></i>` : ""}<span>${esc(t)}</span></li>`; }).join("")}</ul></div>`).join("");
   return `<section class="sec skills" id="competencias" data-nav="competencias" aria-labelledby="h-sk"><div class="wrap">
     <header class="sh"><p class="eyebrow">${esc(U.nav[3])}</p><h2 id="h-sk">${esc(U.skillsH)}</h2></header>
     <div class="uni"><div class="uni-a"><h3 class="mini">${esc(U.h2skills)}</h3>
-      <ol class="groups">${S.grupos.map((g, i) => `<li class="rv"><span class="gi">0${i + 1}</span><div><h4>${esc(g[0])}</h4><p>${esc(g[1])}</p></div></li>`).join("")}</ol></div>
-    <div class="uni-k"><h3 class="mini">${esc(U.keySkills)}</h3>
-      <ul class="keys">${S.competencias.map(c => `<li class="rv"><b>${esc(c[0])}</b><span>${esc(c[1])}</span></li>`).join("")}</ul></div>
+      <ol class="groups">${S.grupos.map((g, i) => `<li class="rv"><span class="gi">0${i + 1}</span><div><h4>${esc(g[0])}</h4><ul class="g-bul">${splitList(g[1]).map(t => `<li>${esc(t)}</li>`).join("")}</ul></div></li>`).join("")}</ol></div>
     <div class="uni-b"><h3 class="mini">${esc(U.h2tools)}</h3><div class="toolgrid">${tools}</div></div></div></div></section>`;
 }
 

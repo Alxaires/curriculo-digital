@@ -32,7 +32,7 @@ window.SITE_X = {
     projetoDestaque: "Projetos em destaque: LIA — Ligando Informação ao Apoio | Product Builder",
     grupos: [
       ["Product Management", "Estratégia de produto, Product Discovery, roadmap, priorização, OKRs, gestão de backlog, gestão de stakeholders, desenvolvimento de produtos digitais, Scrum, Kanban e Jira."],
-      ["Growth & Product Analytics", "Funis de conversão, comportamento do usuário, teste A/B, MVP, KPIs, experimentação, testes A/B, otimização de jornadas, aquisição, conversão e engajamento."],
+      ["Growth & Product Analytics", "Funis de conversão, comportamento do usuário, testes A/B, MVP, KPIs, experimentação, otimização de jornadas, aquisição, conversão e engajamento."],
       ["Data & Analytics", "GA4 (especialista), Google Tag Manager, BigQuery, SQL, Python, Power BI, Looker Studio (especialista), Amplitude, Mixpanel, Hotjar, PostHog e Snowflake."],
       ["Monetization & Digital Business", "Estratégia de monetização, receita publicitária, patrocínios, programática, Salesforce, streaming e análise de performance comercial."],
       ["AI Product Development", "LLMs, prototipagem de produtos, Product Discovery assistido por IA, automação de workflows, agentes de IA, Make, n8n, Cursor e ferramentas de desenvolvimento assistido."]
@@ -40,7 +40,6 @@ window.SITE_X = {
     /* Ferramentas do PDF que não estavam em data.js */
     ferramentasExtra: { "Analytics e dados": ["Snowflake"], "IA aplicada": ["LLMs", "Make", "n8n", "Cursor"] },
     formacao: [
-      { t: "Pós-graduação Lato Sensu em IA e Negócios: Estratégia, Inovação e Resultados", i: "PUC-Rio", s: "cursando" },
       { t: "Pós-graduação em Digital Product Management — Estratégia, Liderança e Criação de Produtos com IA", i: "FIAP", s: "cursando" },
       { t: "Curso (48 hrs): Big Data & Data Science", i: "FGV", s: "" },
       { t: "Pós-graduação em Marketing Digital", i: "ESPM", s: "" },
@@ -76,7 +75,6 @@ window.SITE_X = {
       ["AI Product Development", "LLMs, product prototyping, AI-assisted Product Discovery, workflow automation, AI agents, Make, n8n, Cursor and assisted-development tools."]
     ],
     formacao: [
-      { t: "Lato Sensu Postgraduate Program in AI and Business: Strategy, Innovation and Results", i: "PUC-Rio", s: "in progress" },
       { t: "Postgraduate Program in Digital Product Management — Strategy, Leadership and AI Product Creation", i: "FIAP", s: "in progress" },
       { t: "Course (48 hrs): Big Data & Data Science", i: "FGV", s: "" },
       { t: "Postgraduate degree in Digital Marketing", i: "ESPM", s: "" },
