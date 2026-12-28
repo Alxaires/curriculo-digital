@@ -109,8 +109,10 @@ function logoMark(e) {
   return "";
 }
 
+const VIS = [`<svg class="cv cv-g" viewBox="0 0 64 32"><polyline points="2,28 16,20 28,23 42,10 52,13 62,3"/><circle cx="62" cy="3" r="2.4"/></svg>`,`<svg class="cv cv-m" viewBox="0 0 64 32"><rect x="4" y="16" width="9" height="14"/><rect x="19" y="10" width="9" height="20"/><rect x="34" y="14" width="9" height="16"/><rect x="49" y="4" width="9" height="26"/></svg>`,`<svg class="cv cv-a" viewBox="0 0 64 32"><circle cx="32" cy="16" r="12"/><circle class="arc" cx="32" cy="16" r="12"/><circle class="dot" cx="32" cy="4" r="2.4"/></svg>`,`<svg class="cv cv-i" viewBox="0 0 64 32"><line x1="10" y1="22" x2="32" y2="8"/><line x1="32" y1="8" x2="54" y2="22"/><line x1="10" y1="22" x2="54" y2="22"/><circle cx="10" cy="22" r="3"/><circle cx="32" cy="8" r="3"/><circle cx="54" cy="22" r="3"/></svg>`];
 function hero() {
   const [n1, ...n2] = S.nome.toUpperCase().split(" "), last = n2.join(" ");
+  const en = lang === "en";
   return `<section class="hero hx" id="inicio" data-nav="inicio" aria-labelledby="h-name">
     <div class="hx-bg" aria-hidden="true">
       <div class="hx-beams"></div><div class="hx-glow"></div>
@@ -119,9 +121,9 @@ function hero() {
     </div>
     <canvas class="hx-cv front" aria-hidden="true"></canvas>
     <div class="wrap hx-grid">
-      <div class="hx-top"><span class="hx-pill"><i></i>Portfolio / CV</span><span class="hx-tags">Product · Growth · ${lang === "en" ? "Monetization" : "Monetização"} · Analytics</span></div>
+      <div class="hx-top"><span class="hx-pill"><i></i>Portfolio / CV</span><span class="hx-tags">Product · Growth · ${en ? "Monetization" : "Monetização"} · Analytics</span></div>
       <h1 class="hx-name" id="h-name"><span class="hx-a">${esc(n1)}</span><span class="hx-b">${esc(last)}</span></h1>
-      <div class="hx-sub"><span class="bar"></span><p class="sig-1">Product Manager</p><i class="dot"></i><p class="sig-2">${lang === "en" ? "Growth · Monetization · Product Analytics" : "Growth · Monetização · Product Analytics"}</p></div>
+      <div class="hx-sub"><span class="bar"></span><p class="sig-1">Product Manager</p><span class="dot"></span><p class="sig-2">Growth · ${en ? "Monetization" : "Monetização"} · Product Analytics</p></div>
       <p class="hx-lead">${esc(S.resumoLongo[0])}</p>
       <div class="hx-ctas">
         <a class="cta main" href="#trajetoria">${esc(U.ctaStory)}<i>${IC.arrow}</i></a>
@@ -449,4 +451,41 @@ function legacy() {
 addEventListener("hashchange", legacy);
 
 render(); legacy();
+function heroEd() {
+  const h = document.getElementById("inicio"); if (!h) return;
+  h.querySelectorAll(".ed-a,.ed-b").forEach((el, k) => {
+    const t = el.textContent; el.setAttribute("aria-label", t); el.textContent = "";
+    [...t].forEach((c, i) => { const l = document.createElement("span"); l.className = "l"; l.setAttribute("aria-hidden", "true"); l.style.setProperty("--i", i + (k ? 4 : 0)); l.textContent = c; el.appendChild(l); });
+  });
+  if (calm) return;
+  const li = [...h.querySelectorAll(".ed-cl li")]; let n = 0, hold = false;
+  const set = i => { li.forEach((x, j) => x.classList.toggle("on", j === i)); scramble(li[i].querySelector("h3")); };
+  const scramble = el => { const fin = el.dataset.t || (el.dataset.t = el.textContent), ch = "ABCDEFGHIJKLMNOPQRSTUVWXYZ+·%"; let f = 0; clearInterval(el._s); el._s = setInterval(() => { f++; el.textContent = [...fin].map((c, k) => c === " " || k < f / 2 ? c : ch[(Math.random() * ch.length) | 0]).join(""); if (f / 2 >= fin.length) { clearInterval(el._s); el.textContent = fin; } }, 38); };
+  set(0); setInterval(() => { if (!hold && !document.hidden) { n = (n + 1) % li.length; set(n); } }, 2600);
+  li.forEach((x, i) => { x.addEventListener("pointerenter", () => { hold = true; n = i; set(i); }); x.addEventListener("pointerleave", () => { hold = false; }); });
+}
+function heroBand() {
+  const h = document.getElementById("inicio"); if (!h) return;
+  const svg = h.querySelector(".ed-band"); if (!svg) return;
+  const t1 = svg.querySelector("#edt1"), t2 = svg.querySelector("#edt2"), p1 = svg.querySelector("#edp1"), p2 = svg.querySelector("#edp2"), comet = svg.querySelector("#edcomet");
+  const W = ["Growth", lang === "en" ? "Monetization" : "Monetização", "Product Analytics", lang === "en" ? "Data & AI" : "Dados & IA"];
+  const unit = W.map(w => w + "  ✦  ").join("");
+  const text1 = svg.querySelector(".eb-main"), text2 = svg.querySelector(".eb-echo");
+  const mk = n => { t1.textContent = unit.repeat(n); t2.textContent = unit.repeat(n); };
+  mk(1); const C = Math.max(1200, t1.getComputedTextLength()); const N = Math.ceil(2600 / C) + 2; mk(N);
+  const pts = (ph, cy, A, k, off) => { const P = []; for (let x = -200; x <= 1800; x += 100) P.push([x, cy + off + A * Math.sin(x * k + ph) + A * .35 * Math.sin(x * k * 2.3 - ph * 1.4)]); return P; };
+  const bez = P => { let d = "M" + P[0][0] + " " + P[0][1]; for (let i = 0; i < P.length - 1; i++) { const p0 = P[i - 1] || P[i], p1 = P[i], p2 = P[i + 1], p3 = P[i + 2] || p2; d += " C" + (p1[0] + (p2[0] - p0[0]) / 6).toFixed(1) + " " + (p1[1] + (p2[1] - p0[1]) / 6).toFixed(1) + "," + (p2[0] - (p3[0] - p1[0]) / 6).toFixed(1) + " " + (p2[1] - (p3[1] - p1[1]) / 6).toFixed(1) + "," + p2[0] + " " + p2[1]; } return d; };
+  const frame = t => {
+    const ph = t * .00042;
+    p1.setAttribute("d", bez(pts(ph, 535, 38, .0046, 0)));
+    p2.setAttribute("d", bez(pts(ph * .8 + 1.2, 535, 46, .0039, 40)));
+    t1.setAttribute("startOffset", (-((t * .045) % C)).toFixed(1));
+    t2.setAttribute("startOffset", (-(C - ((t * .028) % C))).toFixed(1));
+    if (comet) { const L = p1.getTotalLength(), q = p1.getPointAtLength(L * (.12 + .76 * ((t * .00011) % 1))); comet.setAttribute("cx", q.x.toFixed(1)); comet.setAttribute("cy", q.y.toFixed(1)); }
+  };
+  frame(0);
+  if (calm) return;
+  let on = true; new IntersectionObserver(e => { on = e[0].isIntersecting; }).observe(svg);
+  const loop = t => { if (on && !document.hidden) frame(t); requestAnimationFrame(loop); }; requestAnimationFrame(loop);
+}
 })();
