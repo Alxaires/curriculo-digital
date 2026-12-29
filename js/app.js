@@ -144,33 +144,47 @@ function profile() {
   </div></section>`;
 }
 
-function chapter(c, i) {
-  const H = S.historia, comp = (S.capEmpresas[i] || []);
+function tlPanel(c, i) {
+  const comp = (S.capEmpresas[i] || []);
   const res = c.resultados ? `<div class="ch-res" aria-label="${esc(U.mainResults)}">${c.resultados.map(r => `<div><b>${esc(r.n)}</b><span>${esc(r.t)}</span></div>`).join("")}</div>` : "";
-  const body = `
-    <p class="ch-eye"><span>${esc(U.chapter)} ${c.n}</span>${c.eyebrow ? `<span class="ch-eye2">${esc(c.eyebrow)}</span>` : ""}</p>
-    <h3 class="ch-t">${esc(c.titulo)}</h3>
-    <p class="ch-tag">${esc(c.tag)}</p>
-    <p class="ch-desc">${esc(c.desc)}</p>
-    ${c.pos ? `<div class="ch-pos"><p>${esc(c.pos)}</p>${c.posChips ? `<ul aria-hidden="true">${c.posChips.map(x => `<li>${esc(x)}</li>`).join('<li class="pl">+</li>')}</ul>` : ""}</div>` : ""}
-    <h4 class="mini">${esc(U.developed)}</h4>
-    <ul class="ch-list">${c.destaques.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
-    ${res}
-    ${comp.length ? `<div class="ch-co"><span>${esc(U.related)}</span>${comp.map(n => `<b class="chip">${esc(n)}</b>`).join("")}</div>` : ""}
-    <p class="ch-msg">${esc(c.msg)}</p>`;
-  return `<article class="ch ch${i + 1}" aria-labelledby="ch-${i}">
-    <span class="ch-num" aria-hidden="true">${c.n}</span>
-    <div class="ch-art rv" aria-hidden="true">${ART[i]()}</div>
-    <div class="ch-body rv" id="ch-${i}">${body}</div>
+  return `<article class="tl-panel${i === 0 ? " on" : ""}" role="tabpanel" id="tp-${i}" aria-labelledby="tn-${i}" tabindex="0"${i === 0 ? "" : " hidden"}>
+    <div class="tl-art" aria-hidden="true">${ART[i]()}</div>
+    <div class="tl-c tl-c1">
+      <p class="ch-eye"><span>${esc(U.chapter)} ${c.n}</span>${c.eyebrow ? `<span class="ch-eye2">${esc(c.eyebrow)}</span>` : ""}</p>
+      <h3 class="ch-t">${esc(c.titulo)}</h3>
+      <p class="ch-tag">${esc(c.tag)}</p>
+      <p class="ch-desc">${esc(c.desc)}</p>
+      ${c.pos ? `<div class="ch-pos"><p>${esc(c.pos)}</p>${c.posChips ? `<ul aria-hidden="true">${c.posChips.map(x => `<li>${esc(x)}</li>`).join('<li class="pl">+</li>')}</ul>` : ""}</div>` : ""}
+    </div>
+    <div class="tl-c tl-c2">
+      <h4 class="mini">${esc(U.developed)}</h4>
+      <ul class="ch-list">${c.destaques.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
+    </div>
+    <div class="tl-c tl-c3">
+      ${res}
+      ${comp.length ? `<div class="ch-co"><span>${esc(U.related)}</span>${comp.map(n => `<b class="chip">${esc(n)}</b>`).join("")}</div>` : ""}
+      <p class="ch-msg">${esc(c.msg)}</p>
+    </div>
   </article>`;
 }
 
 function trajetoria() {
-  const H = S.historia, tri = U.triad;
-  return `<section class="sec story" id="trajetoria" data-nav="trajetoria" aria-labelledby="h-story"><div class="wrap grid">
+  const H = S.historia, tri = U.triad, cs = H.capitulos;
+  return `<section class="sec story tlsec" id="trajetoria" data-nav="trajetoria" aria-labelledby="h-story"><div class="wrap grid">
     <header class="sh wide"><p class="eyebrow">${esc(U.nav[1])}</p><h2 id="h-story">${esc(U.h2story)}</h2>
       <p class="story-title">${esc(H.titulo)}</p><p class="lead">${esc(H.subtitulo)}</p></header></div>
-    ${H.capitulos.map(chapter).join("")}
+    <div class="wrap"><div class="tl rv" id="tl" data-a="0" style="--a:0;--n:${cs.length}">
+      <div class="tl-rail" role="tablist" aria-label="${esc(U.h2story)}">
+        <span class="tl-line" aria-hidden="true"><i class="tl-fill"></i><b class="tl-spark"></b></span>
+        ${cs.map((c, i) => `<button class="tl-node${i === 0 ? " on" : ""}" type="button" role="tab" id="tn-${i}" aria-selected="${i === 0}" aria-controls="tp-${i}" tabindex="${i === 0 ? 0 : -1}" style="--i:${i}">
+          <span class="tl-dot"><em>${c.n}</em></span>
+          <span class="tl-lab"><small>${esc(U.chapter)} ${c.n}</small><strong>${esc(c.titulo)}</strong></span></button>`).join("")}
+      </div>
+      <div class="tl-stage" id="tl-stage">
+        <span class="tl-ghost" id="tl-ghost" aria-hidden="true">01</span>
+        ${cs.map(tlPanel).join("")}
+      </div>
+    </div></div>
     <div class="wrap"><div class="fin rv"><p class="fin-q">${esc(H.conclusao.frase)}</p>
       <div class="venn" aria-hidden="true"><i class="vn a"></i><i class="vn b"></i><i class="vn c"></i><span class="t a">${esc(tri[0])}</span><span class="t b">${esc(tri[1])}</span><span class="t c">${esc(tri[2])}</span></div>
       <p class="fin-c">${esc(H.conclusao.complemento)}</p></div></div>
@@ -271,7 +285,7 @@ function chrome() {
 }
 function render() {
   app.innerHTML = hero() + profile() + trajetoria() + experiencia() + competencias() + formacao() + cases() + contato();
-  chrome(); observe(); heroFx(); heroCanvas(); wireAcc(); wireCases();
+  chrome(); observe(); heroFx(); heroCanvas(); wireAcc(); wireCases(); wireTimeline();
 }
 function wireAcc() {
   app.querySelectorAll(".exp-h").forEach(b => b.addEventListener("click", () => {
@@ -451,6 +465,41 @@ function legacy() {
 addEventListener("hashchange", legacy);
 
 render(); legacy();
+function wireTimeline() {
+  const tl = document.getElementById("tl"); if (!tl) return;
+  const nodes = [...tl.querySelectorAll(".tl-node")], panels = [...tl.querySelectorAll(".tl-panel")];
+  const ghost = document.getElementById("tl-ghost"), stage = document.getElementById("tl-stage");
+  const hov = window.matchMedia && matchMedia("(hover:hover) and (pointer:fine)").matches;
+  let cur = 0, t = 0;
+  function go(i, focus) {
+    if (i === cur || i < 0 || i >= nodes.length) { if (focus && nodes[i]) nodes[i].focus(); return; }
+    tl.style.setProperty("--dir", i > cur ? 1 : -1);
+    nodes.forEach((n, k) => {
+      n.classList.toggle("on", k === i); n.classList.toggle("done", k < i);
+      n.setAttribute("aria-selected", k === i); n.tabIndex = k === i ? 0 : -1;
+    });
+    panels.forEach((p, k) => { p.classList.toggle("on", k === i); p.hidden = k !== i; });
+    tl.dataset.a = i; tl.style.setProperty("--a", i);
+    if (ghost) { ghost.classList.remove("flip"); void ghost.offsetWidth; ghost.textContent = "0" + (i + 1); ghost.classList.add("flip"); }
+    cur = i; if (focus) nodes[i].focus();
+  }
+  nodes.forEach((n, i) => {
+    n.addEventListener("click", () => go(i));
+    if (hov) { n.addEventListener("pointerenter", () => { clearTimeout(t); t = setTimeout(() => go(i), 90); }); n.addEventListener("pointerleave", () => clearTimeout(t)); }
+    n.addEventListener("keydown", e => {
+      const k = e.key;
+      if (k === "ArrowRight" || k === "ArrowDown") { e.preventDefault(); go(Math.min(cur + 1, nodes.length - 1), true); }
+      else if (k === "ArrowLeft" || k === "ArrowUp") { e.preventDefault(); go(Math.max(cur - 1, 0), true); }
+      else if (k === "Home") { e.preventDefault(); go(0, true); }
+      else if (k === "End") { e.preventDefault(); go(nodes.length - 1, true); }
+    });
+  });
+  if (stage && !calm && hov) stage.addEventListener("pointermove", e => {
+    const r = stage.getBoundingClientRect();
+    stage.style.setProperty("--mx", (e.clientX - r.left) + "px"); stage.style.setProperty("--my", (e.clientY - r.top) + "px");
+  });
+}
+
 function heroEd() {
   const h = document.getElementById("inicio"); if (!h) return;
   h.querySelectorAll(".ed-a,.ed-b").forEach((el, k) => {
