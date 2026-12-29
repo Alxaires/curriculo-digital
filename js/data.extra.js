@@ -19,7 +19,7 @@ window.SITE_X = {
     capEmpresas: [["Admira Web"], ["Compra-facil.com", "África", "Oi"], ["Infoglobo", "Globo"], ["Globo", "Oi"], []],
     /* Resultados reportados em cada experiência (mesma ordem de SITE.experiencia) — todos citados nos textos originais */
     expResultados: [
-      [["+15%", "conversão em e-commerce, em um dos projetos"]],
+      [["+7%", "conversão em e-commerce, em um dos projetos"]],
       [["R$ 30 mi+", "em receita (formatos publicitários, projetos especiais e patrocínio)"], ["1 bi+", "de pageviews em três meses no Cartola FC"]],
       [],
       [["+13%", "no volume de assinantes (reportado)"]],
@@ -56,7 +56,7 @@ window.SITE_X = {
       "Experience in monetization initiatives that generated more than R$ 30 million in revenue, optimizations with a 13% increase in subscriber volume, and the evolution of digital products with gains in conversion and active users. Knowledge of Product Discovery, Product Analytics, experimentation, data and leadership of multidisciplinary initiatives. Today I develop my own products and explore applications of generative AI in discovery, analysis and automation."
     ],
     expResultados: [
-      [["+15%", "conversion in e-commerce, in one of the projects"]],
+      [["+7%", "conversion in e-commerce, in one of the projects"]],
       [["R$ 30M+", "in revenue (advertising formats, special projects and sponsorship)"], ["1B+", "pageviews in three months on Cartola FC"]],
       [],
       [["+13%", "in subscriber volume (reported)"]],
