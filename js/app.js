@@ -260,16 +260,14 @@ function contato() {
 }
 
 function contactArt() {
-  const rings = [70, 120, 172, 226].map((r, i) => `<circle class="ring" style="animation-delay:${-i * 1.4}s" cx="300" cy="300" r="${r}" stroke="url(#ctg)" stroke-width="${i % 2 ? 1 : 1.5}" opacity="${(.9 - i * .17).toFixed(2)}"/>`).join("");
-  const nodes = [[96, 190], [520, 150], [548, 400], [140, 470], [330, 40]].map(([x, y], i) => `<path d="M${x} ${y}L300 300" stroke="#98BBD8" stroke-opacity=".25" stroke-dasharray="2 7"/><circle cx="${x}" cy="${y}" r="${i % 2 ? 4 : 6}" fill="#EEF3FA"/><circle class="pulse" style="animation-delay:${i * .9}s" cx="${x}" cy="${y}" r="12" stroke="#98BBD8" stroke-opacity=".6"/>`).join("");
   return `<svg viewBox="0 0 600 600" fill="none" aria-hidden="true" focusable="false"><defs>
-    <linearGradient id="ctg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EEF3FA"/><stop offset=".6" stop-color="#98BBD8"/><stop offset="1" stop-color="#345A80"/></linearGradient>
-    <linearGradient id="ctf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EEF3FA" stop-opacity=".42"/><stop offset="1" stop-color="#345A80" stop-opacity=".12"/></linearGradient>
-    <radialGradient id="ctr"><stop offset="0" stop-color="#4C8DFF" stop-opacity=".35"/><stop offset="1" stop-color="#4C8DFF" stop-opacity="0"/></radialGradient></defs>
-    <circle cx="300" cy="300" r="250" fill="url(#ctr)"/>${rings}${nodes}
-    <g class="plane" style="animation-duration:11s"><path d="M170 232h260a14 14 0 0 1 14 14v116a14 14 0 0 1-14 14H170a14 14 0 0 1-14-14V246a14 14 0 0 1 14-14z" fill="url(#ctf)" stroke="url(#ctg)" stroke-width="1.6"/>
-    <path d="M160 242 300 330 440 242" stroke="#EEF3FA" stroke-opacity=".85" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M160 366 266 292M440 366 334 292" stroke="#98BBD8" stroke-opacity=".4"/></g></svg>`;
+    <linearGradient id="cs-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4fd1ff"/><stop offset=".55" stop-color="#4C8DFF"/><stop offset="1" stop-color="#ffb54d"/></linearGradient>
+    <radialGradient id="cs-r" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2a64d8" stop-opacity=".45"/><stop offset="1" stop-color="#2a64d8" stop-opacity="0"/></radialGradient></defs>
+    <circle cx="300" cy="300" r="290" fill="url(#cs-r)"/>
+    <rect x="120" y="186" width="360" height="228" rx="42" fill="#EEF3FA" fill-opacity=".06" stroke="url(#cs-g)" stroke-width="2.6"/>
+    <path class="cs-sweep" d="M131 212 300 328 469 212" stroke="url(#cs-g)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle class="cs-pulse" cx="472" cy="181" r="12" stroke="#ffb54d" stroke-width="2.4"/>
+    <circle cx="472" cy="181" r="11" fill="#ffb54d"/></svg>`;
 }
 
 /* ---------- Render + comportamento ---------- */
